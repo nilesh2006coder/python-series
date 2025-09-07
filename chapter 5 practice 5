@@ -1,0 +1,21 @@
+# search for a number x in this tuple using loop 
+[1,4,9,16,25,36,49,64,81,100]
+x = int(input("enter a number to search:"))
+num = (1,4,9,16,25,36,49,64,81,100)
+i = 0
+found = False
+while i < len(num):
+    if num[i] == x:
+        found = True
+        break
+    i += 1      
+if found:
+    print(f"{x} is found in the tuple")
+else:
+    print(f"{x} is not found in the tuple")
+ 
+    
+    
+    
+    
+    

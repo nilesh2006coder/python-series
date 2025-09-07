@@ -1,0 +1,6 @@
+# write a program to find side of square
+
+
+side = float(input("side of square"))
+print("area of square =", side * side)
+

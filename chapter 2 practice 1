@@ -1,0 +1,4 @@
+# WAP to take a name as input and print a length of name 
+
+name = input("enter your name")
+print(len(name))

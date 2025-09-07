@@ -1,0 +1,13 @@
+# write  a program to enter marks of three subjects from the user and store them in dictionary.start with an empty 
+# dictionary and add one by one. use subject name as key and mark as value.
+marks ={}
+x = int(input("enter marks of phy: "))
+marks.update({"phy": x})
+
+x = int(input("enter marks of chem: "))
+marks.update({"chem": x})
+
+x = int(input("enter marks of math: "))
+marks.update({"math": x})
+
+print(marks)

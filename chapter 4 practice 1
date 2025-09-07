@@ -1,0 +1,9 @@
+# store following word meaning in python dictionary
+# table:"a piece of furniture", "a set of data arranged in rows and columns"
+# cat:"a small domesticated carnivorous mammal"
+
+dictionary = {
+  "cat" :"a small domestic carnivorous animal",
+  "table" :["a piece of furniture", "a set of data arranged in rows and columns"]
+}
+print(dictionary)

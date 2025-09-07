@@ -1,0 +1,11 @@
+# WAP to find the greatest of three number entered by the user
+a = int(input("first number"))
+b = int(input("second numbeer"))
+c = int(input("third number"))
+
+if(a>=b and a>=c):
+    print("a is greater")
+elif(b>=a and b>=c):
+    print("b is greater")
+else:
+    print("c is greater")

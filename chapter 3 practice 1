@@ -1,0 +1,15 @@
+# WAP to ask the user enter the name of their 3 favorite movies and store them in a list.
+
+movie1 = input("enter the name of your first favourite movie:")
+movie2 = input("enter the name of your second favourite movie:")
+movie3 = input("enter the name of your third favourite movie:")
+
+movies = [movie1, movie2, movie3,]
+print(movies)
+
+movies = []
+movies.append(input("enter the name of your first favourite movie:"))
+movies.append(input("enter the name of your second favourite movie:"))
+movies.append(input("enter the name of your third favourite movie:"))
+
+print(movies)
