@@ -1,4 +1,5 @@
-# WAP to find the occurence o '$' in a string
+# WAP to find the occurence of '$' in a string
 
 str = "hi $i am the $ symbol $99.94"
+
 print(str.count('$')) 
